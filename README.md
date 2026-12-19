@@ -151,7 +151,7 @@ https://callstand.com/mcp
 
 ### Claude (claude.ai and the desktop app)
 
-1. Open **Settings → Connectors → Add custom connector** and paste `https://callstand.com/mcp`.
+1. Open [Callstand in Claude's connector directory](https://claude.ai/directory/connectors/callstand). Or add it by hand: **Settings → Connectors → Add custom connector**, then paste `https://callstand.com/mcp`.
 2. Click **Connect**, then sign in or create your free Callstand account on the page that opens.
 3. Ask for the skill by name, for example: "Use the Callstand Hook Examples skill to write 8 hooks for my video about …".
 

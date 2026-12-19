@@ -5,11 +5,12 @@ Checked on 2026-12-18 against callstand.com's live skill and guide pages and the
 ## The connector
 
 - **MCP server URL:** `https://callstand.com/mcp` (remote, streamable HTTP, sign-in with OAuth).
+- **Claude directory listing:** https://claude.ai/directory/connectors/callstand (listed in Claude's connector directory as of 2026-12-19).
 - **Account:** sign-in creates a free Callstand account if you don't have one.
 
 ## Claude (claude.ai and the desktop app)
 
-1. Open **Settings → Connectors → Add custom connector** and paste `https://callstand.com/mcp`.
+1. Open [Callstand in Claude's connector directory](https://claude.ai/directory/connectors/callstand). Or add it by hand: **Settings → Connectors → Add custom connector**, then paste `https://callstand.com/mcp`.
 2. Click **Connect**, then create your free Callstand account or sign in on the page that opens.
 3. Ask, for example: "Use the Callstand Hook Examples skill to write 8 hooks for my video about …".
 
