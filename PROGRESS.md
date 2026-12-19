@@ -4,7 +4,7 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 ## Current phase
 
-**Phase 2 (big list): done. Next run: Phase 3 (career suite, first skill folder only, then an approval issue).**
+**Phase 3 (career suite): first skill folder built, waiting for approval on issue #2. Next run: if andriu343 approved #2, build the other 6 career skills the same way; if they asked for changes, make them and ask again; otherwise change nothing.**
 
 ## Done
 
@@ -13,9 +13,12 @@ This file holds the scheduled task's state. Each run reads it first and does one
 - 2026-12-18: Phase 1 approved by andriu343 on issue #1 (comment 2026-12-19 05:13 UTC). Decisions: lead magnets = hook-examples and linkedin-headline-examples; ChatGPT steps confirmed; public copy says "free credits on sign-up" with no number.
 - 2026-12-18: Phase 2. README written: 100 skills in 8 groups, install steps for Claude, Claude Code and ChatGPT, FAQ, MIT LICENSE, repo description and topics. All 101 README links returned HTTP 200. Checked the Claude Code plugin marketplace docs and skills.sh docs (facts in SETUP-FACTS.md).
 
+- 2026-12-18: Phase 3 started. Created callstand/claude-career-skills (public, MIT, topics set) with skills/cover-letter-examples (connector SKILL.md, README, 2 real examples), repo README and .claude-plugin/marketplace.json (marketplace `callstand-career-skills`, plugin `callstand-career`). Validated with `claude plugin validate --strict` and installed from GitHub in a throwaway config. Opened issue #2.
+
 ## Open approval issues
 
-- None waiting. Issue #1 is approved (left open; nothing deleted).
+- #2 "Approve: career suite first skill (cover-letter-examples)", opened 2026-12-18. Waiting for andriu343.
+- Issue #1 is approved (left open; nothing deleted).
 
 ## Notes for later phases
 
@@ -24,4 +27,8 @@ This file holds the scheduled task's state. Each run reads it first and does one
 - Callstand entries link only to their callstand.com page for now. Add the suite folder link as each suite is built (phases 3 to 5).
 - No marketplace.json or skills.sh listing in this repo (it has no skill folders). Each suite repo gets `.claude-plugin/marketplace.json` with skills at `skills/<name>/SKILL.md`; run `claude plugin validate` before publishing. The `/plugin` in-session commands are not verified: publish only the `claude plugin ...` shell commands and `npx skills add callstand/<repo>`.
 - Avoid reserved names: a marketplace can't be named `agent-skills` or `claude-code-plugins`; plugin names can't start with `claude-`. So the plugin inside `claude-career-skills` needs a name like `callstand-career`.
-- Callstand spend so far: $0.
+- **Field mapping learned in Phase 3:** for cover-letter-examples, the job description is only used when it's in `artifact`; in `offer` or `past_results` it was ignored. Put the job description, referral and reasons in `artifact` as labeled blocks (`JOB DESCRIPTION: ...`). Check the same thing for each new skill during its test.
+- The local Claude Code CLI is at `~/Library/Application Support/Claude/claude-code/<version>/<hash>/claude.app/Contents/MacOS/claude` (not on PATH). To test installs without touching real settings, set `CLAUDE_CONFIG_DIR` to a scratch folder.
+- `npx skills add` was not run, only documented from the skills.sh docs.
+- Link claude-career-skills from best-claude-skills once phases 3 to 5 are done (task order).
+- Callstand spend so far: $2.00 charged in Phase 3 (4 calls on 2026-12-18), but the balance fell $3.00 (8,400 to 8,100 credits). Flagged in issue #2.
