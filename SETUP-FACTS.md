@@ -31,7 +31,7 @@ Source: callstand.com/guides/how-to-install-skills-in-claude-code and callstand.
 2. Choose **OAuth**, accept the risk notice, select **Create**, and sign in or create your free Callstand account.
 3. In a new chat, type `@` and pick Callstand.
 
-Source: callstand.com/skills/<handle> pages. **UNCONFIRMED:** the exact ChatGPT menu names change often and vary by plan. They weren't checked inside ChatGPT in this run.
+Source: callstand.com/skills/<handle> pages. **Confirmed** by the owner on 2026-12-18 (approval issue #1): they've used Callstand in ChatGPT, so these steps can be published as they are.
 
 ## Also documented on callstand.com (not needed for the Claude repos)
 
@@ -43,7 +43,7 @@ Source: callstand.com/skills/<handle> pages. **UNCONFIRMED:** the exact ChatGPT 
 
 - **Free skills** (open-source, loaded with `get_skill`) cost nothing. `find_skills` and `get_skill` keep working with zero credits.
 - **Callstand skills** cost **$0.50 per run** (strategize, draft or critique), paid from prepaid credits. 100 credits = $1.00.
-- **Free credits on sign-up.** The skill pages say "Free credits when you sign up." The sign-in page code says "500 free credits to start, no card needed". **UNCONFIRMED** whether 500 is still the live amount, so public copy says "free credits on sign-up" without a number.
+- **Free credits on sign-up.** The skill pages say "Free credits when you sign up." Owner's decision (issue #1, 2026-12-18): public copy says "free credits on sign-up" **without a number**, in case the amount changes.
 - **Buying credits:** at https://callstand.com/dashboard#credits (Stripe checkout). Packs: $10 = 1,000 credits, $25 = 2,500, $50 = 5,000, or a custom amount from $5 to $2,000. Card processing (about 4% + $0.30) is added to the charge.
 - **When credits run out**, a paid call returns `error: "Insufficient credits."` with a `top_up_url` (currently https://callstand.com/dashboard#credits). Show that link to the user.
 
@@ -77,3 +77,11 @@ All verbs share the same fields, so a connector skill puts the user's facts into
 - `past_results`: extra real context (job description, past results, stories)
 - `constraints`: limits such as length, tone or deadline
 - `artifact`: the user's existing draft (required for critique)
+
+## Skill files, plugin marketplaces and skills.sh (checked 2026-12-18 in the official docs)
+
+- **Claude Code skill locations** ([docs](https://code.claude.com/docs/en/skills)): personal `~/.claude/skills/<skill-name>/SKILL.md` (all projects), project `.claude/skills/<skill-name>/SKILL.md`, plugin `<plugin>/skills/<skill-name>/SKILL.md`. Frontmatter: `description` is the field that matters (Claude uses it to pick the skill); `name` defaults to the folder name. The description plus `when_to_use` is cut at 1,536 characters in the skill listing. Keep SKILL.md under 500 lines.
+- **Plugin marketplace** ([docs](https://code.claude.com/docs/en/plugin-marketplaces), [reference](https://code.claude.com/docs/en/plugins/marketplace-reference)): file at `.claude-plugin/marketplace.json` in the repo root. Required: `name`, `owner` (with `name`), `plugins` (each entry needs `name` and `source`). A relative `source` such as `"./plugins/x"` resolves from the repo root; `..` is not allowed. If a plugin has no `plugin.json`, the marketplace entry is its manifest and can list `skills` directly. Names use letters, digits, `.`, `_` and `-`. Reserved marketplace names include `agent-skills`, `anthropic-agent-skills`, `claude-plugins-official` and `claude-code-plugins`; plugin names can't start with `claude-` or `anthropic-`.
+- **Verified install commands (shell):** `claude plugin marketplace add <owner>/<repo>`, then `claude plugin install <plugin>@<marketplace>`. Check a marketplace with `claude plugin validate <path>`. The in-session `/plugin ...` form was not checked, so don't publish it.
+- **skills.sh** ([site](https://skills.sh/docs), [CLI](https://github.com/vercel-labs/skills)): there is no submission step. The leaderboard is built from anonymous install telemetry of the `skills` CLI, so a repo shows up once people install from it. Install command: `npx skills add <owner>/<repo>`, one skill with `--skill <name>`, Claude Code only with `-a claude-code` (needs Node.js 22.20 or later). The CLI finds `SKILL.md` files at the repo root, in `skills/<name>/`, `.claude/skills/` or `.agents/skills/` (up to 3 levels deep), and also reads `.claude-plugin/marketplace.json`. Frontmatter needs `name` (lowercase, hyphens) and `description`.
+- **Decision for this repo:** best-claude-skills holds no skill folders of its own, so it gets no `marketplace.json` and no skills.sh listing. Each suite repo (Phase 3 on) gets one, with its skills at `skills/<name>/SKILL.md`, validated with `claude plugin validate` before publishing.
