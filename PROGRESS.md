@@ -4,7 +4,7 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 ## Current phase
 
-**Phase 4 (growth suite) is next: create callstand/claude-growth-skills with marketing-pro, email-templates, brand-voice-guide, newsletter-template, press-release-template, instagram-captions, following the same rules as the career folders (Phase 3 approval covers the folder format). Check each callstand.com page first; leave out any skill without a live page.**
+**Phase 4 (growth suite), 4 of 6 skills built. Next run: build press-release-template and instagram-captions in callstand/claude-growth-skills the same way (2 tested examples each), add them to its README table and marketplace.json, link their folders from best-claude-skills, then move to Phase 5 (YouTube suite).**
 
 ## Done
 
@@ -17,6 +17,7 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 - 2026-12-21: Phase 3 approved by andriu343 in the Claude Code chat (they answered "Yes, approved" when asked; recorded as a comment on issue #2). Built resume-checker, salary-negotiation, resignation-letter and reference-letter in callstand/claude-career-skills (connector SKILL.md, README with before/after, 2 real examples each), updated the repo README table and marketplace.json (v0.2.0, 5 skills). `claude plugin validate --strict` passed. Commit 886419f. Spend: 8 calls, $4.00 (balance 7,600 → 7,200 credits, matches).
 - 2026-12-22: Phase 3 finished (run started from the Claude Code chat with "continue"). Built letter-of-intent (connector skill) and linkedin-headline-examples (free lead magnet: full SKILL.md adapted from the paid skill's method, with "For expert review, run the critique on Callstand" as the last step). 2 real examples each. Callstand's own count for one LinkedIn headline was wrong (said 120, real 113); kept the output as returned and added a note, and the free SKILL.md says to count characters exactly. marketplace.json v0.3.0 with all 7 skills; `claude plugin validate --strict` passed and `claude plugin install` from GitHub installed all 7 in a throwaway config. Commit e269edd. best-claude-skills now links claude-career-skills, each career entry links its skill folder, and LinkedIn Headline Examples is labeled free. Spend: 4 calls, $2.00 (balance 6,700 to 6,500).
+- 2026-12-22: Phase 4 started (from the Claude Code chat: "Yes, start Phase 4"). Created callstand/claude-growth-skills (public, MIT, topics, description) with marketing-pro, email-templates, brand-voice-guide and newsletter-template: connector SKILL.md, README with before/after, 2 real examples each. marketplace `callstand-growth-skills`, plugin `callstand-growth` v0.1.0; `claude plugin validate --strict` passed and install from GitHub gave all 4 skills. Commit 0449063. Linked from best-claude-skills (section note + skill folder links) and from the career README. Spend: 9 calls, $4.50 (balance 6,500 to 6,050). With the earlier Phase 3 run, $6.50 was spent on 2026-12-22 across two chat-started runs.
 
 ## Open approval issues
 
@@ -34,5 +35,8 @@ This file holds the scheduled task's state. Each run reads it first and does one
 - The local Claude Code CLI is at `~/Library/Application Support/Claude/claude-code/<version>/<hash>/claude.app/Contents/MacOS/claude` (not on PATH). To test installs without touching real settings, set `CLAUDE_CONFIG_DIR` to a scratch folder.
 - `npx skills add` was not run, only documented from the skills.sh docs.
 - claude-career-skills is linked from best-claude-skills (done 2026-12-22). Link the growth and YouTube repos there and from each other's READMEs as they're built.
+- marketing-pro is by Uphill Content (a practitioner on Callstand), page callstand.com/p/marketing-pro. It's B2B and tech only: a consumer request (Instagram caption for a candle shop) came back `status: "out_of_scope"` and was still charged $0.50. Its SKILL.md tells the AI not to send such requests. Worth raising with Callstand: should out_of_scope calls be charged?
+- Fictional names in examples: check they don't match a real company in the same field. Renamed Northbeam, Shiftbase and Ledgerly (all real) to Marginlens, Rebook PT and Crewledger, with a note in each example.
+- Not tested: `MODE: apply` (brand-voice-guide) and `MODE: plan` (newsletter-template) in `artifact`. The SKILL.md files describe them from the skill's documented modes; test them when convenient.
 - Balance drops not from this task: 8,100 to 7,600 (2026-12-18 to 2026-12-21) and 7,200 to 6,700 (2026-12-21 to 2026-12-22).
 - Callstand spend so far: $2.00 charged in Phase 3 (4 calls on 2026-12-18), but the balance fell $3.00 (8,400 to 8,100 credits). Flagged in issue #2. Before this run's calls the balance was 7,600, so 500 credits went to other use between runs (not this task).
