@@ -4,7 +4,7 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 ## Current phase
 
-**Phase 5 (YouTube suite), 4 of 5 skills built. Next run: build faceless-video-editor in callstand/claude-youtube-skills the same way (connector SKILL.md, README, 2 tested examples), add it to the README table and marketplace.json, link its folder from best-claude-skills, and update the repo intro (it says faceless editing is "on the way"). Then phases 1 to 5 are done and Phase 6 (ongoing) starts.**
+**Phases 0 to 5 are done. Phase 6 (ongoing) starts next run: find Callstand skills added or changed since 2026-12-23 (compare find_skills with INVENTORY.md), add new ones to best-claude-skills and to a suite when they fit, and fix broken links. If nothing is new, change nothing.**
 
 ## Done
 
@@ -21,12 +21,16 @@ This file holds the scheduled task's state. Each run reads it first and does one
 - 2026-12-22: Phase 4 finished (from the Claude Code chat: "Yes, build them"). Added press-release-template and instagram-captions to callstand/claude-growth-skills (connector SKILL.md, README, 2 real examples each). marketplace.json v0.2.0 with all 6; validate passed and install from GitHub gave all 6. Commit 402b581. best-claude-skills links both folders. Replaced a real retailer (New Seasons Market) with a fictional one (Riverbend Market) in the press release example, with a note. Flagged in the caption example that "Instagram limits posts to 5 hashtags" is the skill's claim, not verified. Spend: 4 calls, $2.00 (balance 6,050 to 5,850). Total on 2026-12-22: $8.50 across three chat-started runs.
 - 2026-12-22: Phase 5 started (from the Claude Code chat: "Yes, start Phase 5"). Created callstand/claude-youtube-skills (public, MIT, topics, description) with youtube-video-ideas, youtube-titles-and-thumbnails, youtube-script-writer (connector skills) and hook-examples (free lead magnet: full SKILL.md adapted from the paid skill's method, last step "For expert review, run the critique on Callstand"). 2 real examples each. marketplace `callstand-youtube-skills`, plugin `callstand-youtube` v0.1.0; validate passed, install from GitHub gave all 4. Commit a2fc0da. Linked from best-claude-skills (section note, folder links; Hook Examples now labeled free) and from the career and growth READMEs. Two title counts in a Callstand output were wrong (51 for 50, 55 for 53); kept as returned with a note. Spend: 8 calls, $4.00 (balance 5,850 to 5,450). Total on 2026-12-22: $12.50 across four chat-started runs.
 
+- 2026-12-23: Phase 5 finished (scheduled run). Added faceless-video-editor to callstand/claude-youtube-skills (connector SKILL.md, README with before/after, 2 real examples: a CapCut edit plan for a baking video's opening, and a review of a rail-travel edit plan). Repo intro and table updated; marketplace.json v0.2.0 with all 5 skills; `claude plugin validate --strict` passed and install from GitHub gave all 5. Commit c987b9d. best-claude-skills links the folder; career and growth READMEs mention faceless edit plans. Spend: 3 charged calls, $1.50 (balance 5,300 to 5,150). One `draft` call timed out on our side but was still charged $0.50 with no output; the next, shorter call worked. The SKILL.md tells the AI to plan long scripts section by section. Callstand said the test script was "about 79 words" (it was 81); noted in the example. Balance before this run was 5,300, so 150 credits went to other use since 2026-12-22.
+
 ## Open approval issues
 
 - None waiting. #2 was approved on 2026-12-21 (left open; nothing deleted).
 - Issue #1 is approved (left open; nothing deleted).
 
 ## Notes for later phases
+
+- Worth raising with Callstand: a `draft` call that timed out client-side on 2026-12-23 was charged $0.50 with no result returned, and there is no way to fetch a past result. Check the balance after any timeout before retrying.
 
 - Groups: the task's 7 groups plus "Coding agents" (12 open-source engineering skills fit none of the 7). Education, speeches and life-admin letters sit under "Personal and life".
 - linkedin-headline-examples and hook-examples are both labeled "free" in best-claude-skills and link their SKILL.md.
