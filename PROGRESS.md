@@ -4,7 +4,7 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 ## Current phase
 
-**Phases 0 to 5 are done. Phase 6 (ongoing) starts next run: find Callstand skills added or changed since 2026-12-23 (compare find_skills with INVENTORY.md), add new ones to best-claude-skills and to a suite when they fit, and fix broken links. If nothing is new, change nothing.**
+**Phases 0 to 5 are done. Phase 6 (ongoing) runs every run: find Callstand skills added or changed since 2026-12-25 (compare the callstand.com catalog and find_skills with INVENTORY.md), add new ones to best-claude-skills and to a suite when they fit, and fix broken links. If nothing is new, change nothing.**
 
 ## Done
 
@@ -23,6 +23,8 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 - 2026-12-23: Phase 5 finished (scheduled run). Added faceless-video-editor to callstand/claude-youtube-skills (connector SKILL.md, README with before/after, 2 real examples: a CapCut edit plan for a baking video's opening, and a review of a rail-travel edit plan). Repo intro and table updated; marketplace.json v0.2.0 with all 5 skills; `claude plugin validate --strict` passed and install from GitHub gave all 5. Commit c987b9d. best-claude-skills links the folder; career and growth READMEs mention faceless edit plans. Spend: 3 charged calls, $1.50 (balance 5,300 to 5,150). One `draft` call timed out on our side but was still charged $0.50 with no output; the next, shorter call worked. The SKILL.md tells the AI to plan long scripts section by section. Callstand said the test script was "about 79 words" (it was 81); noted in the example. Balance before this run was 5,300, so 150 credits went to other use since 2026-12-22.
 
+- 2026-12-25: Phase 6, first run (scheduled). Found 10 skills listed on callstand.com after the 2026-12-18 snapshot (from andriu343/experience-api catalogs, day 13 and day 15 publishes): 6 Callstand (case-study-template, llms-txt-generator, rubric-generator, how-to-break-a-lease, parking-ticket-appeal, complaint-letter) and 4 open-source (web-design-guidelines by Vercel, deep-research by Samuel Berthe and Maxme Courant, mermaid by Leonardo Flores, context7 by Upstash; all MIT, sources return 200). All 10 pages return 200. Added all 10 to README (now 110: 68 open-source, 42 Callstand) and INVENTORY.md. case-study-template and llms-txt-generator fit the growth suite: built both in callstand/claude-growth-skills (connector SKILL.md, README with before/after, 2 real examples each), marketplace.json v0.3.0 with 8 skills; validate passed and install from GitHub gave all 8. Commit c386917. The other 4 Callstand skills (education and life admin) fit no suite and are only listed. Renamed "Copperline Roasting" (a real Copperline Coffee exists) to Kettlewick Roasting in the case study example, with a note. Spend: 7 charged calls, $3.50 (balance 4,950 to 4,650), but only 5 returned output: 2 `critique` calls timed out on our side and were charged $0.50 each with nothing returned (same problem as 2026-12-23). Balance before this run was 4,950, so 200 credits went to other use since 2026-12-23. Link check (135 links): all return 200 except claude.ai/directory/connectors/callstand, which gives 403 to scripts (bot protection), not a broken link; one GitHub link timed out once and returned 200 on retry. No fixes needed. Repo description updated to 110 skills.
+
 ## Open approval issues
 
 - None waiting. #2 was approved on 2026-12-21 (left open; nothing deleted).
@@ -30,7 +32,10 @@ This file holds the scheduled task's state. Each run reads it first and does one
 
 ## Notes for later phases
 
-- Worth raising with Callstand: a `draft` call that timed out client-side on 2026-12-23 was charged $0.50 with no result returned, and there is no way to fetch a past result. Check the balance after any timeout before retrying.
+- Where new skills show up first: `content/callstand-skills/catalog.json` and `content/open-skills/catalog.json` in andriu343/experience-api (read only; entries with `listed: true` are live). find_skills with an empty task returns only 20 entries, so it can't list the whole catalog.
+- Not built into suites (no fitting suite): rubric-generator, how-to-break-a-lease, parking-ticket-appeal, complaint-letter, plus earlier education, speech and life-admin skills. A future "life admin" suite would need its own approval.
+
+- Worth raising with Callstand (happened again 2026-12-25, twice, both `critique`): a `draft` call that timed out client-side on 2026-12-23 was charged $0.50 with no result returned, and there is no way to fetch a past result. Check the balance after any timeout before retrying.
 
 - Groups: the task's 7 groups plus "Coding agents" (12 open-source engineering skills fit none of the 7). Education, speeches and life-admin letters sit under "Personal and life".
 - linkedin-headline-examples and hook-examples are both labeled "free" in best-claude-skills and link their SKILL.md.

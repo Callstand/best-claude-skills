@@ -4,7 +4,7 @@ A curated list of Claude skills (agent skills in the `SKILL.md` format) for Clau
 
 **Who made what.** Most skills here are open-source and belong to their authors: each one links to its original source, with its author and license. Skills marked *runs on Callstand (paid per use)* are made by Callstand (or, for Uphill Content - Marketing, by a practitioner on Callstand). Your AI calls them through the Callstand connector, and their expert instructions stay on Callstand.
 
-This list holds 100 skills: 64 open-source and 36 that run on Callstand. The full table, with handles and page links, is in [INVENTORY.md](INVENTORY.md).
+This list holds 110 skills: 68 open-source and 42 that run on Callstand. The full table, with handles and page links, is in [INVENTORY.md](INVENTORY.md).
 
 ## Contents
 
@@ -27,6 +27,8 @@ The Callstand marketing skills install from one repo: [callstand/claude-growth-s
 - **[Press Release Writer](https://callstand.com/skills/press-release-template?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)* · [skill folder](https://github.com/callstand/claude-growth-skills/tree/main/skills/press-release-template). Checks that you have real news, finds the angle, and writes a one-page release a busy reporter can use, plus the pitch email to send it with. It never invents numbers or quotes.
 - **[Brand Voice Guide](https://callstand.com/skills/brand-voice-guide?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)* · [skill folder](https://github.com/callstand/claude-growth-skills/tree/main/skills/brand-voice-guide). Turns your best real writing into a short brand voice guide: a few clear traits with examples, how tone shifts by channel, a word list, style rules and instructions your AI tools can follow.
 - **[Instagram Captions](https://callstand.com/skills/instagram-captions?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)* · [skill folder](https://github.com/callstand/claude-growth-skills/tree/main/skills/instagram-captions). Writes three captions for one specific post, in your voice, with a first line that works before the "more" cut, search keywords, one call to action and a few specific hashtags.
+- **[Case Study Writer](https://callstand.com/skills/case-study-template?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)* · [skill folder](https://github.com/callstand/claude-growth-skills/tree/main/skills/case-study-template). Turns interview notes or a call transcript into a customer case study with result-first headlines, a results box, the customer as the hero and real quotes, and lists the questions to fill any gaps. Never invents numbers or quotes.
+- **[llms.txt Generator](https://callstand.com/skills/llms-txt-generator?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)* · [skill folder](https://github.com/callstand/claude-growth-skills/tree/main/skills/llms-txt-generator). Writes or fixes your llms.txt in the current format: the pages an AI agent actually needs, one factual line per link, only your real URLs, and an honest note on what the file can and can't do.
 - **[Copywriting](https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/copywriting/SKILL.md)** by Corey Haines (MIT). Write or rewrite homepage, landing and pricing page copy with claims you can back up.
 - **[AI SEO (GEO / AEO)](https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/ai-seo/SKILL.md)** by Corey Haines (MIT). Get your brand cited in ChatGPT, Perplexity and Google AI Overviews.
 - **[SEO Audit](https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/seo-audit/SKILL.md)** by Corey Haines (MIT). Diagnose why a site or page isn't ranking: technical, on-page, speed and local SEO.
@@ -78,6 +80,8 @@ The Callstand YouTube skills install from one repo: [callstand/claude-youtube-sk
 - **[Anthropic Skills](https://github.com/anthropics/skills/blob/HEAD/skills)** by Anthropic (Apache-2.0). Anthropic's official collection of agent skills: the Word, Excel, PowerPoint and PDF skills behind Claude's file features, plus Skill Creator, Frontend Design, MCP Builder and more.
 - **[Skill Creator](https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md)** by Anthropic (Apache-2.0). Anthropic's skill for writing, testing and improving other agent skills.
 - **[Find Skills](https://github.com/vercel-labs/skills/blob/HEAD/skills/find-skills/SKILL.md)** by Vercel (MIT). Vercel's skill for discovering and installing other agent skills from the open ecosystem.
+- **[Deep Research](https://github.com/samber/cc-skills/blob/HEAD/skills/deep-research/SKILL.md)** by Samuel Berthe and Maxme Courant (MIT). Turns a research question into parallel web searches, checks claims across sources, tracks confidence and writes a cited Markdown report.
+- **[Mermaid Diagrams](https://github.com/softaworks/agent-toolkit/blob/HEAD/skills/mermaid-diagrams/SKILL.md)** by Leonardo Flores (MIT). Teaches your AI to pick the right Mermaid diagram type and write clean, renderable flowcharts, sequence, class, ER, C4 and state diagrams.
 
 ## Design and frontend
 
@@ -104,6 +108,7 @@ The Callstand YouTube skills install from one repo: [callstand/claude-youtube-sk
 - **[Expo Router](https://github.com/expo/skills/blob/HEAD/plugins/expo/skills/expo-router/SKILL.md)** by Expo (MIT). The Expo team's skill for navigation with Expo Router: file-based routes, groups, native Stack, NativeTabs, modals, form sheets, headers and search bars.
 - **[Expo Upgrade](https://github.com/expo/skills/blob/HEAD/plugins/expo/skills/expo-upgrade/SKILL.md)** by Expo (MIT). The Expo team's skill for upgrading Expo SDK versions: dependencies, deprecated packages, moved imports, caches and prebuild.
 - **[EAS Update](https://github.com/expo/skills/blob/HEAD/plugins/expo/skills/eas-update/SKILL.md)** by Expo (MIT). The Expo team's skill for over-the-air updates with EAS Update: channels, branches, runtime versions, publishing and debugging builds that don't pick up an update.
+- **[Web Design Guidelines](https://github.com/vercel-labs/agent-skills/blob/HEAD/skills/web-design-guidelines/SKILL.md)** by Vercel (MIT). Reviews your UI code against about 100 web interface rules (accessibility, focus, forms, motion, copy) and returns terse file:line fixes.
 
 ## Coding agents
 
@@ -119,6 +124,7 @@ The Callstand YouTube skills install from one repo: [callstand/claude-youtube-sk
 - **[Agent Browser](https://github.com/vercel-labs/agent-browser/blob/HEAD/skills/agent-browser/SKILL.md)** by Vercel (Apache-2.0). Vercel's Apache-2.0 skill and command-line browser for AI agents: open pages, read them as a short list of elements, click, fill forms and test your web app from the terminal.
 - **[Playwright](https://github.com/microsoft/playwright-cli/blob/HEAD/skills/playwright-cli/SKILL.md)** by Microsoft (Apache-2.0). Microsoft's Apache-2.0 playwright-cli skill: your coding agent drives a real browser with short commands, reads compact page snapshots, and turns what it did into Playwright test code.
 - **[Caveman](https://github.com/JuliusBrussee/caveman/blob/HEAD/skills/caveman/SKILL.md)** by Julius Brussee (Apache-2.0). A free, Apache-2.0 skill that makes Claude Code and other coding agents answer in short, plain sentences while keeping code, commands, numbers and error messages exact.
+- **[Context7](https://github.com/upstash/context7/blob/HEAD/skills/find-docs/SKILL.md)** by Upstash (MIT). Upstash's official skill that makes your coding agent look up current, version-specific docs and code examples with the Context7 CLI instead of guessing from training data.
 
 ## Writing quality
 
@@ -146,6 +152,10 @@ The Callstand YouTube skills install from one repo: [callstand/claude-youtube-sk
 - **[Demand Letter](https://callstand.com/skills/demand-letter?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Turns your facts into a short, calm demand letter with one exact amount, a calendar deadline and the real next step, plus a send-and-keep checklist. It never invents facts or laws.
 - **[Cease and Desist Letter](https://callstand.com/skills/cease-and-desist-letter?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Drafts or checks a cease and desist letter with the specific conduct, a clear demand, a dated deadline and only consequences you will actually follow through on.
 - **[Car Price Negotiation](https://callstand.com/skills/car-price-negotiation?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Builds your car negotiation plan around one written out-the-door number, with the email to send dealers, lines for every common pushback, and a finance-office checklist. It never invents prices or fees.
+- **[Rubric Generator](https://callstand.com/skills/rubric-generator?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Builds a rubric from your assignment and outcomes, with observable descriptions at every level, criteria that don't overlap and points that match the grade you'd give. Also critiques and rewrites the rubric you have.
+- **[How to Break a Lease](https://callstand.com/skills/how-to-break-a-lease?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Reads your lease clauses, checks for a real legal exit, lays out your options cheapest first with dollar amounts, and writes a calm lease break letter that asks for a signed release. Marks every state rule you need to check.
+- **[Parking Ticket Appeal](https://callstand.com/skills/parking-ticket-appeal?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Finds the strongest honest defense on your ticket, sets your deadline, tells you what to photograph and writes a short appeal that asks for dismissal or a reduction. No invented excuses or ordinances.
+- **[Complaint Letter](https://callstand.com/skills/complaint-letter?utm_source=github&utm_campaign=best-claude-skills)** by Callstand · *runs on Callstand (paid per use)*. Writes a calm, short complaint letter or refund request with the problem and the remedy up front, a deadline, and a step-by-step plan if they don't reply. No threats, no invented facts.
 
 ## How to install skills in Claude, Claude Code and ChatGPT
 
